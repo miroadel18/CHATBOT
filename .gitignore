@@ -1,0 +1,9 @@
+# compiled classes (Eclipse rebuilds them)
+bin/
+*.class
+
+# macOS
+.DS_Store
+
+# never commit secrets
+.env
